@@ -192,10 +192,10 @@ test('the sheet of a project changes, and a project is copied and deleted', asyn
   assert.equal(app.store.get().projects.length, 1);
 });
 
-test('with sales on, the third project asks for the full version and the saved ones stay usable', async () => {
-  const projects = [PROJECT, { ...PROJECT, id: 'p2', name: 'Mesa' }];
+test('with sales on, the fifth project asks for the full version and the saved ones stay usable', async () => {
+  const projects = [PROJECT, ...['p2', 'p3', 'p4'].map(id => ({ ...PROJECT, id, name: id === 'p2' ? 'Mesa' : id }))];
   const app = await open({ data: { projects }, salesOn: true });
-  assert.match(text(), /A versão gratuita guarda 2 projetos/);
+  assert.match(text(), /A versão gratuita guarda 4 projetos/);
   app.go('novo');
   await title('Novo projeto');
   assert.match(text(), /A versão gratuita/);
@@ -203,7 +203,7 @@ test('with sales on, the third project asks for the full version and the saved o
   await title('Mesa');
   click('Duplicar projeto');
   assert.match(toasts(), /A versão gratuita/);
-  assert.equal(app.store.get().projects.length, 2);
+  assert.equal(app.store.get().projects.length, 4);
   fill('Peça', 'x');
   fill('Comprimento', '100');
   fill('Largura', '100');

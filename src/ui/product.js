@@ -15,6 +15,7 @@ export const product = {
     ['', 'Projetos'],
     ['chapas', 'Chapas'],
   ],
+  sections: { novo: '', dados: '', projeto: '', peca: '', colar: '', plano: '', chapa: 'chapas' },
   screens: {
     '': projectsScreen,
     novo: projectFormScreen,

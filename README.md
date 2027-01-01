@@ -59,7 +59,7 @@ Domínio próprio, VPS e Play Store estão em [docs/PUBLISHING.md](docs/PUBLISHI
 
 ## Como ligar a venda
 
-Hoje tudo é gratuito e o site diz isso. A venda liga sozinha quando o `site.config.json` tem e-mail de contato, dados do vendedor e uma forma de pagamento (Pix ou página de venda). A partir daí, a versão gratuita guarda 2 projetos ao mesmo tempo e a completa custa o valor de `price`. Quem já tem mais projetos não perde nenhum.
+Hoje tudo é gratuito e o site diz isso. A venda liga sozinha quando o `site.config.json` tem e-mail de contato, dados do vendedor e uma forma de pagamento (Pix ou página de venda). A partir daí, a versão gratuita guarda 4 projetos ao mesmo tempo e a completa custa o valor de `price`. Quem já tem mais projetos não perde nenhum.
 
 O passo a passo, com a criação da chave de cada comprador, está em [docs/PUBLISHING.md](docs/PUBLISHING.md).
 

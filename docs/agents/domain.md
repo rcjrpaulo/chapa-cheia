@@ -23,7 +23,7 @@ Measures are in millimetres with one decimal. Sources and dates are in `NOTES.md
 
 ## Limits of the free version
 
-`LIMITS = { projects: 2 }`. Everything else is open. With sales off there is no limit at all.
+`LIMITS = { projects: 4 }`. Everything else is open. With sales off there is no limit at all.
 
 ## Stored data
 

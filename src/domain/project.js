@@ -2,8 +2,8 @@
 import { cleanNumber, cleanText } from '../core/text.js';
 import { round } from '../core/money.js';
 
-export const LIMITS = { projects: 2 };
-export const LIMITS_TEXT = 'A versão gratuita guarda 2 projetos ao mesmo tempo. A completa não tem limite.';
+export const LIMITS = { projects: 4 };
+export const LIMITS_TEXT = 'A versão gratuita guarda 4 projetos ao mesmo tempo. A completa não tem limite.';
 
 /** [smallest, largest] accepted for each number. */
 export const RANGES = {

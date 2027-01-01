@@ -29,9 +29,10 @@ The minimum by area ignores geometry, so the real distance to the best plan is s
 two rows are the honest bad news: when the pieces are a perfect puzzle the search rarely finds it. Furniture lists are not
 like that, but the texts never promise the best plan.
 
-In Chrome on the same computer 200 pieces took 1.4 to 2.1 s on the first run and 0.1 s once warm (up to 2.3 s on the
-first run with a larger limit, 4 million). The same code without the JIT took 0.6 s, so most of the first run seems to be the
-browser compiling. The e2e prints the time of each run. **Not measured on a real phone.**
+In Chrome on the same computer the whole plan screen with 200 pieces takes 41 ms, and 270 to 400 ms with the processor slowed
+down 6 times. Ten million rectangles instead of three saved no sheet in 120 random jobs. Beware when measuring: a Node built for
+Intel starts Chrome translated by Rosetta, and the same search looks 20 to 100 times slower (`file $(which node)`).
+**Not measured on a real phone.**
 
 ## Sources
 
