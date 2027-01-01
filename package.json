@@ -2,7 +2,7 @@
   "name": "chapa-cheia",
   "version": "1.0.0",
   "private": true,
-  "description": "Template of the offline tools",
+  "description": "Offline cutting plans for MDF, MDP and plywood sheets, for Brazilian woodworkers",
   "type": "module",
   "engines": {
     "node": ">=22.22.1"

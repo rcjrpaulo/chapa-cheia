@@ -186,8 +186,12 @@ progress {
   width: 100%;
   height: auto;
 }
-.large .cut {
+.drawing .cut {
+  max-height: 36rem;
+}
+.drawing.large .cut {
   width: 62rem;
+  max-height: none;
   max-width: none;
 }
 .cut text {
@@ -237,7 +241,7 @@ progress {
 
 /* Home */
 .hero-plan {
-  margin: 0 0 2rem;
+  margin: 1.2rem 0 0;
 }
 .hero-plan figcaption {
   margin-top: 0.5rem;
@@ -255,4 +259,20 @@ progress {
   .hero-plan {
     margin: 0;
   }
+}
+.steps {
+  display: grid;
+  gap: 0.7rem;
+  max-width: 44rem;
+  padding-left: 1.4rem;
+}
+.wide-text {
+  max-width: 44rem;
+}
+.features h3 {
+  font-size: 1.2rem;
+}
+.is-site main > h2,
+.faq h2 {
+  margin-top: 2rem;
 }
