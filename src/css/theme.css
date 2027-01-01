@@ -1,33 +1,48 @@
-/* Identity of the product: only colors, fonts and shape. Each product has its own; site.css does not change. */
+@import url('product.css');
+/* Identity: the enamel green of workshop machines, MDF in the drawings and square corners, as a cut sheet has. */
 :root {
-  --bg: #f6f7f9;
+  --bg: #f1f3ee;
   --surface: #ffffff;
-  --surface-2: #e9eef4;
-  --ink: #18212b;
-  --ink-2: #4b5a69;
-  --line: #cfd7df;
-  --accent: #1f4e79;
+  --surface-2: #e3e8e0;
+  --ink: #1b2420;
+  --ink-2: #4d5a53;
+  --line: #c9d1c8;
+  --accent: #14584a;
   --on-accent: #ffffff;
-  --accent-soft: #dce8f3;
-  --danger: #a3261b;
-  --warning-soft: #fdf1d3;
-  --radius: 12px;
+  --accent-soft: #d8e8e1;
+  --danger: #a5301b;
+  --warning-soft: #fbeccb;
+  --radius: 4px;
   --font: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-  --font-title: var(--font);
+  --font-title: 'Avenir Next Condensed', 'Roboto Condensed', 'sans-serif-condensed', 'Arial Narrow', var(--font);
+  --board: #fffdf8;
+  --piece: #f0d9b3;
+  --piece-line: #3a2c17;
+  --piece-ink: #1f170b;
+  --free: #e9ece6;
+  --hatch: #bcc5bb;
+  --tape: #b3401f;
   color-scheme: light dark;
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #10161c;
-    --surface: #19222b;
-    --surface-2: #24303c;
-    --ink: #eef2f6;
-    --ink-2: #aebbc8;
-    --line: #37454f;
-    --accent: #8fc1ee;
-    --on-accent: #0b1a28;
-    --accent-soft: #1d3346;
-    --danger: #ff9b8f;
-    --warning-soft: #3a3115;
+    --bg: #121815;
+    --surface: #1b2420;
+    --surface-2: #28332e;
+    --ink: #edf2ee;
+    --ink-2: #aebbb3;
+    --line: #3b4942;
+    --accent: #7fd0b8;
+    --on-accent: #0a201a;
+    --accent-soft: #1f3d34;
+    --danger: #ff9f8a;
+    --warning-soft: #413313;
+    --board: #20180d;
+    --piece: #6a5130;
+    --piece-line: #f0d9b3;
+    --piece-ink: #fff6e6;
+    --free: #27302b;
+    --hatch: #46544c;
+    --tape: #ff8f66;
   }
 }
