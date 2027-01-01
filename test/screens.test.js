@@ -288,8 +288,12 @@ test('without a share sheet the PDF is downloaded and the person is told what to
   URL.createObjectURL = () => 'blob:x';
   window.HTMLAnchorElement.prototype.click = () => {};
   const button = [...document.querySelectorAll('button')].find(b => b.textContent === 'Compartilhar PDF');
+  // The address of the file is released a minute later: without this, the test would wait for it.
+  const { setTimeout: original } = globalThis;
+  globalThis.setTimeout = (action, delay) => (delay > 10_000 ? 0 : original(action, delay));
   button.click();
   await until(() => /Anexe o arquivo/.test(toasts()));
+  globalThis.setTimeout = original;
 });
 
 test('the plan is remembered, and what does not fit is listed', async () => {
