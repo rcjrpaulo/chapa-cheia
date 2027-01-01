@@ -23,7 +23,24 @@ The arrow points to what is imported. ESLint blocks the opposite (`no-restricted
   `context.store.update(state => …)` and then `context.render()` or `context.go('route')`.
 - **`src/site/`** turns `content/` into pages. `scripts/` touches disk, network and Chrome.
 
-__PRODUCT_LAYERS__
+## Layers of this product
+
+```
+project.js ─► toJob() ─► optimizer.js ─► packer.js
+     ▲                        │ plan { sheets, missing }
+ paste.js                     ▼
+                plan.js (numbers, CSV, texts) ─► drawing.js (shapes) ─► ui/sheet-svg.js (screen)
+                                                                    └─► plan-pdf.js (PDF)
+```
+
+- **`packer.js`** makes one attempt: an order of pieces plus one set of rules. It is the hot path: no function or object created
+  per candidate. Integers in tenths of a millimetre.
+- **`optimizer.js`** runs the attempts and keeps the best. `searchPlan()` is a generator, so `ui/plan-runner.js` can run it in
+  slices of 14 ms and stop it when the person leaves the screen.
+- **`drawing.js`** returns rectangles, lines and texts with a `role`. The screen and the PDF paint the same shapes: a change in
+  the drawing is made once.
+- **`ui/plan-runner.js`** remembers the last 20 plans of the visit. Plans are never stored: they are recalculated from the
+  project, so a new version of the optimizer may draw another plan. That is why the screen tells the person to keep the PDF.
 
 ## Where to put new code
 

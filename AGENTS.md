@@ -1,6 +1,8 @@
 # Chapa Cheia: guide for agents
 
-__ONE_PARAGRAPH: what it is, for whom, and the worst possible defect here.__
+Cutting plans for MDF, MDP and plywood sheets, for the woodworker who cuts and for whoever orders the cut at the store. The
+worst possible defect is a drawing that cannot be cut as shown: a piece overlapping another, out of the sheet, without room
+for the blade or turned against the grain. It ruins a sheet that costs hundreds of reais.
 
 Static site + offline web app (plain JavaScript, no framework) and a small Android shell that packages the same app.
 There is no server, database or login.
@@ -30,7 +32,13 @@ There is no server, database or login.
 6. **Honest sales**: no fake urgency, testimonial or counter. Sales only turn on with the legal data of the seller.
 7. **No production dependency.** A new tool goes into `devDependencies`, with an exact version.
 8. **The private license key and the signing key never enter the repository.**
-__PRODUCT_RESTRICTIONS__
+9. **Every plan must be separable by edge-to-edge cuts.** `test/_verify.js` judges it without sharing code with the optimizer:
+   never import one from the other, and never loosen the judge to make a test pass.
+10. **The plan is a heuristic and the texts say so.** "It cannot use fewer sheets" may only appear when the plan reaches the
+    minimum by area. Never write "the best plan" or "optimal".
+11. **Same input, same plan**: no clock, `Math.random()` or floating-point order in `packer.js` and `optimizer.js`. The effort
+    is limited by counted work, not by time.
+12. **No instructions on operating machines.** The product plans; it does not teach how to saw.
 
 ## Language
 
